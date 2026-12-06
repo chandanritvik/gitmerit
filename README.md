@@ -8,6 +8,8 @@ GitMerit is an open-source proof of concept for a merit-based, AI-assisted softw
 
 > **Status: V0.1 — visual proof of concept.** A working Next.js demo is implemented with fictional, typed seed data. GitHub and live AI integrations are not yet built. All financial values are simulated.
 
+**Live demo:** <https://gitmerit-deploy.vercel.app>
+
 ![GitMerit landing page](docs/screenshots/home.png)
 
 ## Screenshots
