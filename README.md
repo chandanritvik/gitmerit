@@ -22,6 +22,10 @@ GitMerit is an open-source proof of concept for a merit-based, AI-assisted softw
 | --- | --- |
 | ![AI evaluation](docs/screenshots/evaluation.png) | ![Revenue simulator](docs/screenshots/revenue.png) |
 
+| Beyond software | Contributors |
+| --- | --- |
+| ![Beyond software](docs/screenshots/beyond-software.png) | ![Contributors](docs/screenshots/contributors.png) |
+
 ## What V0.1 includes
 
 - A landing page explaining the contribution loop in under 30 seconds.
@@ -30,11 +34,35 @@ GitMerit is an open-source proof of concept for a merit-based, AI-assisted softw
 - A filterable task marketplace with acceptance criteria, difficulty and merit rewards.
 - Five authored AI evaluation scenarios, from excellent to verified abuse, with rubric scores, evidence and separate human decisions.
 - A contributor page that keeps merit, reputation, simulated earnings and the append-only contribution ledger distinct.
-- A beyond-software page showing the same model applied to research, design, education, data, media and hardware.
+- A [beyond-software page](https://gitmerit-deploy.vercel.app/beyond-software) mapping the same model to research, design, education, data, media and hardware, with real-world analogues.
 - An interactive, deterministic revenue simulator with editable merit, zero-point and zero-revenue handling.
 - Light and dark themes, responsive layouts and reusable UI components.
 
 No live AI, GitHub API, authentication, payments or real financial data are involved.
+
+## Beyond software
+
+The model is not limited to code. The demo maps the same loop — contribution, AI
+evidence, human decision, merit, revenue — onto research, design, education, data,
+media and hardware.
+
+That is not hypothetical: the first half of the loop already runs at scale.
+
+| Field | Real examples | Reviewed by | Typically funded by |
+| --- | --- | --- | --- |
+| Research & science | arXiv, OpenAlex, SciPy | moderators and peer reviewers | grants, institutions |
+| Design & creative | GOV.UK Design System, Material Design, Carbon | design-system maintainers, accessibility specialists | sponsorship, hosted tooling |
+| Education | OpenStax, Wikibooks, Khan Academy | educators and subject experts | foundations, institutions |
+| Data & public information | OpenStreetMap, Wikidata, Our World in Data | community validators and domain experts | grants, hosting, APIs |
+| Media & publishing | Wikipedia, ProPublica, Internet Archive | editors and fact-checkers | membership, donations |
+| Hardware & engineering | Arduino, RepRap, BeagleBone | engineers and safety reviewers | manufacturing, support |
+
+These projects are cited as examples, not as demo participants, and are not
+affiliated with GitMerit. Most are funded by grants or donations rather than
+proportional revenue sharing — GitMerit proposes adding auditable merit and
+distribution on top of a loop that already works.
+
+![Real-world analogues](docs/screenshots/beyond-software-examples.png)
 
 ## The idea
 

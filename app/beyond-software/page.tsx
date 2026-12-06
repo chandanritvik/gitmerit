@@ -120,6 +120,45 @@ const alsoFits = [
   { label: "Technical documentation", icon: Wrench },
 ];
 
+const realWorld = [
+  {
+    field: "Research & science",
+    examples: ["arXiv", "OpenAlex", "SciPy"],
+    reviewed: "Moderators, maintainers and domain peer reviewers.",
+    funded: "Grants, institutions and sponsorships.",
+  },
+  {
+    field: "Design & creative work",
+    examples: ["GOV.UK Design System", "Material Design", "Carbon Design System"],
+    reviewed: "Design system maintainers, accessibility specialists and user research.",
+    funded: "Sponsorship, hosted tooling and support.",
+  },
+  {
+    field: "Education & learning",
+    examples: ["OpenStax", "Wikibooks", "Khan Academy"],
+    reviewed: "Educators, subject experts and learner testing.",
+    funded: "Foundations, institutional support and donations.",
+  },
+  {
+    field: "Data & public information",
+    examples: ["OpenStreetMap", "Wikidata", "Our World in Data"],
+    reviewed: "Community validators, domain experts and provenance checks.",
+    funded: "Grants, hosting, APIs and stewardship.",
+  },
+  {
+    field: "Media & publishing",
+    examples: ["Wikipedia", "ProPublica", "Internet Archive"],
+    reviewed: "Editors, fact-checkers and source verification.",
+    funded: "Membership, donations and syndication.",
+  },
+  {
+    field: "Hardware & engineering",
+    examples: ["Arduino", "RepRap", "BeagleBone"],
+    reviewed: "Engineers, test results and safety reviews.",
+    funded: "Manufacturing services, support and certification.",
+  },
+];
+
 export default function BeyondSoftwarePage() {
   return (
     <>
@@ -215,6 +254,52 @@ export default function BeyondSoftwarePage() {
               );
             })}
           </div>
+        </section>
+
+        <section className="mt-14">
+          <SectionHeading
+            eyebrow="Real-world analogues"
+            title="Not hypothetical: the contribution loop already runs at scale."
+            description="Real initiatives already coordinate community contribution and expert review across every field below. Most are funded by grants, donations or sponsorship rather than proportional revenue — GitMerit proposes adding auditable merit and distribution on top."
+          />
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {realWorld.map((item) => (
+              <article key={item.field} className="border border-line bg-panel p-5">
+                <h3 className="text-sm font-semibold tracking-tight text-ink">
+                  {item.field}
+                </h3>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {item.examples.map((example) => (
+                    <li
+                      key={example}
+                      className="border border-line bg-canvas px-2 py-1 text-xs font-medium text-ink-soft"
+                    >
+                      {example}
+                    </li>
+                  ))}
+                </ul>
+                <dl className="mt-4 space-y-2 text-xs leading-5">
+                  <div>
+                    <dt className="text-[10px] font-semibold uppercase tracking-[0.13em] text-muted">
+                      Reviewed by
+                    </dt>
+                    <dd className="text-ink-soft">{item.reviewed}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-[10px] font-semibold uppercase tracking-[0.13em] text-muted">
+                      Funded by
+                    </dt>
+                    <dd className="text-ink-soft">{item.funded}</dd>
+                  </div>
+                </dl>
+              </article>
+            ))}
+          </div>
+          <p className="mt-4 text-xs leading-5 text-muted">
+            These are real projects with real review processes. They are cited as
+            examples, not as participants in this demo, and are not affiliated with
+            GitMerit.
+          </p>
         </section>
 
         <section className="mt-14">
